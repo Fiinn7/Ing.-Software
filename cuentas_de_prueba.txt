@@ -1,0 +1,13 @@
+CUENTAS DE PRUEBA DE KINETIC (para el grupo)
+
+Cliente de la tienda
+Pagina:     http://localhost:8000/tienda/#/login
+Email:      cliente.prueba@kinetic.test
+Contrasena: Kn-cXyUbOiqZ77
+
+Usuario interno (Administrador)
+Pagina:     http://localhost:8000
+Usuario:    interno.prueba
+Contrasena: Kn-Fn6CCzfqE95
+
+Se crean solas al instalar el sistema en cualquier computadora.

@@ -1,0 +1,8 @@
+node_modules/
+.claude/
+*.log
+*.zip
+respaldos/*
+!respaldos/.gitkeep
+public/uploads/*
+!public/uploads/.gitkeep

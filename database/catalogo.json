@@ -1,0 +1,488 @@
+[
+    {
+        "codigo":  "",
+        "nombre":  "Air Force 1 \u002707",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "Leyenda del basketball que define el estilo urbano.",
+        "precio":  4140,
+        "imagen":  "images/nike/airforce1.jpg",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Jordan 1 Retro High",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "Un zapato iconico que trasciende el deporte.",
+        "precio":  6480,
+        "imagen":  "images/nike/nikejordans1.webp",
+        "tallas":  [
+                       {
+                           "talla":  "40",
+                           "stock":  10
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  14
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  9
+                       },
+                       {
+                           "talla":  "43",
+                           "stock":  6
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Dunk Low Panda",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "Diseno bicolor versatil para el dia a dia.",
+        "precio":  3960,
+        "imagen":  "images/nike/nikepandadunk.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  12
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Air Max 270",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "Recorrido ultrasuave con la unidad Air mas grande hasta la fecha.",
+        "precio":  5400,
+        "imagen":  "images/nike/nikeairmax270.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  15
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  19
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  13
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Dunk Low Retro",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "El icono del basketball de los 80 regresa.",
+        "precio":  4140,
+        "imagen":  "images/nike/nikedunklowhigh.jpg",
+        "tallas":  [
+                       {
+                           "talla":  "40",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  15
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  11
+                       },
+                       {
+                           "talla":  "43",
+                           "stock":  8
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Pegasus 40",
+        "marca":  "Nike",
+        "genero":  "Unisex",
+        "descripcion":  "El caballo de batalla con alas para tu carrera.",
+        "precio":  4680,
+        "imagen":  "images/nike/nikepegasus.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  15
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Samba OG",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Clasico atemporal con su distintiva suela de goma.",
+        "precio":  3960,
+        "imagen":  "images/adidas/adidassamba.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  22
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Superstar Classic",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Diseno iconico de puntera tipo concha.",
+        "precio":  3420,
+        "imagen":  "images/adidas/adidassuperstar.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  14
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  9
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Ultraboost Light",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Energia sin limites y comodidad superior.",
+        "precio":  6840,
+        "imagen":  "images/adidas/adidasultraboost.jpg",
+        "tallas":  [
+                       {
+                           "talla":  "40",
+                           "stock":  13
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "43",
+                           "stock":  8
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Dropset Trainer",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Estabilidad y soporte para sesiones intensas.",
+        "precio":  4680,
+        "imagen":  "images/adidas/adidasdropset.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  13
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  9
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Stan Smith",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Icono del tenis que define el minimalismo urbano desde los anos 70.",
+        "precio":  3600,
+        "imagen":  "images/adidas/adidasstansmith.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  24
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  22
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  12
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Terrex",
+        "marca":  "Adidas",
+        "genero":  "Unisex",
+        "descripcion":  "Listo para la aventura al aire libre.",
+        "precio":  5220,
+        "imagen":  "images/adidas/terrex.jpg",
+        "tallas":  [
+                       {
+                           "talla":  "40",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  14
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       },
+                       {
+                           "talla":  "43",
+                           "stock":  7
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Palermo OG",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Estilo retro inspirado en los estadios europeos.",
+        "precio":  3240,
+        "imagen":  "images/puma/pumapalermo.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  15
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Roma Basic",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Elegancia clasica y ligereza.",
+        "precio":  2700,
+        "imagen":  "images/puma/pumaroma.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  20
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  22
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  17
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  11
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Suede Classic",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Icono de la cultura urbana desde los anos 60.",
+        "precio":  3060,
+        "imagen":  "images/puma/pumassuedeclassic.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  19
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  21
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  10
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Puma Clyde",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Estilo heredado del basketball.",
+        "precio":  3420,
+        "imagen":  "images/puma/pumasclyde.webp",
+        "tallas":  [
+                       {
+                           "talla":  "40",
+                           "stock":  14
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "43",
+                           "stock":  8
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Puma x One Piece",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Edicion especial para los nakamas.",
+        "precio":  4320,
+        "imagen":  "images/puma/pumasonepiece.webp",
+        "tallas":  [
+                       {
+                           "talla":  "39",
+                           "stock":  12
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  14
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  10
+                       },
+                       {
+                           "talla":  "42",
+                           "stock":  6
+                       }
+                   ]
+    },
+    {
+        "codigo":  "",
+        "nombre":  "Speedcat OG",
+        "marca":  "Puma",
+        "genero":  "Unisex",
+        "descripcion":  "Estilo iconico de motorsport para la calle.",
+        "precio":  3780,
+        "imagen":  "images/puma/speedcatog.webp",
+        "tallas":  [
+                       {
+                           "talla":  "38",
+                           "stock":  16
+                       },
+                       {
+                           "talla":  "39",
+                           "stock":  18
+                       },
+                       {
+                           "talla":  "40",
+                           "stock":  13
+                       },
+                       {
+                           "talla":  "41",
+                           "stock":  9
+                       }
+                   ]
+    }
+]
